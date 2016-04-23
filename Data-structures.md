@@ -1,6 +1,6 @@
 AirCheck data structures.
 
-## User symptom
+## User symptom record
 ```json
 {
     "_id": "d55be70a-43e1-467a-8c39-fe49945edf6c",
