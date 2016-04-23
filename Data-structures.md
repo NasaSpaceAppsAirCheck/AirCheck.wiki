@@ -7,7 +7,7 @@ AirCheck data structures.
     "symptom": <Symptom>,
     "rating": <1-10>,
     "logged": "2016-04-23T12:41:37.424Z",
-    "ip": "127.0.0.1"
+    "ip": "127.0.0.1",
     "location": {
         "lat": "",
         "long": "",
